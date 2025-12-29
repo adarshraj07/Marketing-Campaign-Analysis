@@ -1,0 +1,77 @@
+📑 Report
+Executive Summary
+
+This report presents the results of an A/B testing study comparing the performance of Facebook and AdWords ad campaigns. The objective was to analyze impressions, clicks, conversions, and costs across both platforms, and identify which channel performed better in terms of efficiency and return on investment.
+
+Overall, Facebook generated higher conversions in the 6–10 conversion category, while AdWords showed steadier performance with more consistent conversion rates across campaigns. The analysis highlights where each platform excelled and provides recommendations for optimizing future advertising strategies.
+
+Dataset Overview
+
+Period covered: 365 days of campaign activity in 2023
+
+Platforms compared: Facebook Ads vs. AdWords
+
+Key variables:
+
+Views, Clicks, Conversions
+
+Cost per Ad
+
+Click-Through Rate (CTR)
+
+Conversion Rate
+
+Cost per Click
+
+The dataset was cleaned and structured to ensure accurate category-based comparisons. Conversion ranges such as less than 6, 6–10, 11–15, etc., were created to simplify analysis.
+
+Methodology
+
+Data Cleaning – Dates were converted to proper datetime format, costs were normalized, and new calculated fields such as CTR and Conversion Rate were validated.
+
+Exploratory Analysis – Descriptive statistics and visualizations (bar charts, line plots) were used to understand distribution of views, clicks, and conversions.
+
+Conversion Categorization – Campaign conversions were grouped into ranges (e.g., less than 6, 6–10, 11–15) for clearer analysis.
+
+A/B Comparison – Side-by-side evaluation of Facebook and AdWords performance by category and metric.
+
+Key Findings
+1. Facebook Performance
+
+Facebook recorded higher total conversions in the 6–10 category, with approximately 125 conversions.
+
+The click-through rate (CTR) was more variable, with some days achieving over 2% CTR while others stayed below 1%.
+
+Cost per click fluctuated significantly, sometimes crossing $7, indicating occasional inefficiency despite strong conversion counts.
+
+Insert Figure 1: Distribution of Facebook Conversions by Category
+
+2. AdWords Performance
+
+AdWords conversions were more evenly spread across categories, with many falling in the less than 6 and 6–10 ranges.
+
+Average AdWords conversion rate was lower compared to Facebook, but the cost per click was more stable (often below $3).
+
+AdWords provided steadier efficiency in terms of spend, though peak conversion counts were generally lower than Facebook.
+
+Insert Figure 2: Distribution of AdWords Conversions by Category
+
+3. Comparative Analysis
+
+Facebook strengths: Higher peaks in conversions (especially 6–10 category), better at achieving occasional high-volume conversion days.
+
+AdWords strengths: Consistent cost efficiency, more predictable CTR and conversion rates, with fewer costly spikes.
+
+Insert Figure 3: Side-by-Side Comparison of Facebook and AdWords CTR Trends
+
+Conclusion and Recommendations
+
+Facebook is better suited when the objective is to maximize conversion counts, especially in campaigns that can tolerate higher variation in cost per click.
+
+AdWords is better for steady performance and cost efficiency, making it suitable for long-term campaigns where predictability matters.
+
+Future campaigns could adopt a hybrid strategy:
+
+Use Facebook for high-impact conversion pushes in shorter bursts.
+
+Use AdWords for maintaining a steady baseline of leads at lower cost.
